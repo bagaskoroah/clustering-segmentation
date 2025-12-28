@@ -33,7 +33,7 @@ Customer Segmentation dataset from Kaggle (https://www.kaggle.com/datasets/visha
 ## Notes:
 
 If you want to see more of the details about this project, please feel free to check it out on my medium link below here:
-
+https://medium.com/@bagaskoroah/from-raw-data-to-customer-segmentation-an-approach-using-k-means-and-dbscan-f0d0f2dfbe98
 
 ## Contact
 
